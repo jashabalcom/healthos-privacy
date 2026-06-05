@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HealthOS — Privacy Policy</title>
+    <style>
+      :root {
+        --ink: #1a1d24;
+        --muted: #51586a;
+        --gold: #9c7c2e;
+        --line: #e7e3d8;
+        --bg: #faf8f2;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 760px; margin: 0 auto; padding: 64px 24px 96px; }
+      header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+      .brand { font-weight: 800; letter-spacing: -0.01em; font-size: 1.15rem; }
+      .brand span { color: var(--gold); }
+      h1 { font-size: 2rem; margin: 14px 0 6px; letter-spacing: -0.02em; }
+      .eff { color: var(--muted); font-size: 0.85rem; font-variant: small-caps; letter-spacing: 0.04em; }
+      h2 { font-size: 1.15rem; margin: 36px 0 8px; }
+      p, li { color: #2b2f3a; }
+      a { color: var(--gold); }
+      ul { padding-left: 1.2rem; }
+      li { margin: 6px 0; }
+      .lead { font-size: 1.05rem; color: var(--muted); }
+      footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+      strong { color: var(--ink); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">HEALTH<span>OS</span></div>
+        <h1>Privacy Policy</h1>
+        <div class="eff">Effective June 4, 2026</div>
+      </header>
+
+      <p class="lead">
+        HealthOS is a personal health and training companion operated by Jasha Balcom ("we," "I"). It is built
+        local-first: your data lives on your own device, and we do not sell, rent, or share it. This policy explains
+        what data the app handles and how.
+      </p>
+
+      <h2>1. Information the app handles</h2>
+      <ul>
+        <li><strong>Information you enter</strong> — bodyweight, measurements, workouts, nutrition, supplements, lab
+          results, habits, and similar health and training data you choose to log.</li>
+        <li><strong>Data from services you connect</strong> — if you connect WHOOP, the app accesses your recovery,
+          sleep, strain/cycle, and workout data. If you use the iOS app and grant access to Apple Health (HealthKit),
+          it may read metrics such as steps, sleep, and workouts.</li>
+        <li><strong>Authentication tokens</strong> — when you connect WHOOP, an authorization (refresh) token is created
+          so the app can retrieve your data on your behalf.</li>
+      </ul>
+
+      <h2>2. Where your data is stored</h2>
+      <ul>
+        <li><strong>On your device.</strong> Health and training data is stored locally in your browser/device
+          (IndexedDB). It is not uploaded to or stored on our servers.</li>
+        <li><strong>Connection tokens.</strong> Your WHOOP authorization token is stored securely in encrypted cloud
+          configuration (AWS Systems Manager Parameter Store, SecureString) solely so the app can fetch your WHOOP
+          data. Your WHOOP health metrics pass through this connection and are cached on your device — they are not
+          retained on our servers.</li>
+        <li><strong>Apple Health.</strong> HealthKit data is read on-device only and is never transmitted off your
+          device by the app.</li>
+      </ul>
+
+      <h2>3. How the app uses your data</h2>
+      <p>
+        Solely to provide the app's features to you — displaying your stats, charts, readiness, and progress. There is
+        no advertising, no behavioral tracking, and no third-party analytics or marketing use of your data.
+      </p>
+
+      <h2>4. WHOOP integration</h2>
+      <ul>
+        <li>The app requests <strong>read-only</strong> WHOOP scopes (recovery, sleep, cycles, workout, profile) plus
+          the <code>offline</code> scope needed to refresh access on your behalf.</li>
+        <li>Access is granted by you through WHOOP's standard OAuth authorization and can be
+          <strong>revoked at any time</strong> from your WHOOP account settings, which immediately ends the app's
+          access.</li>
+        <li>The app uses WHOOP data only to show your own metrics back to you.</li>
+      </ul>
+
+      <h2>5. Sharing</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, or share your personal or health data with third parties. Data is
+        exchanged only with the services you explicitly connect (such as WHOOP), and only to deliver the features you
+        requested.
+      </p>
+
+      <h2>6. Your control & data deletion</h2>
+      <ul>
+        <li>You can reset or delete the app's locally stored data at any time from within the app (and by clearing your
+          browser/site data).</li>
+        <li>You can disconnect WHOOP at any time from your WHOOP account; doing so revokes the stored token.</li>
+        <li>To request deletion of any stored connection token, contact us using the details below.</li>
+      </ul>
+
+      <h2>7. Security</h2>
+      <p>
+        Connections use HTTPS. Authorization tokens are stored encrypted and are never exposed to the browser. Because
+        most data stays on your device, securing your device and account is an important part of keeping your data
+        private.
+      </p>
+
+      <h2>8. Children</h2>
+      <p>HealthOS is not directed to, and is not intended for use by, individuals under the age of 16.</p>
+
+      <h2>9. Changes to this policy</h2>
+      <p>
+        If this policy changes, the updated version will be posted here with a new effective date.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        Questions or requests: <a href="mailto:jashabalcom@gmail.com">jashabalcom@gmail.com</a>.
+      </p>
+
+      <footer>HealthOS · Personal health &amp; training companion · This policy reflects the app's actual data practices.</footer>
+    </div>
+  </body>
+</html>
